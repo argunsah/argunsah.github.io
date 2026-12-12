@@ -39,14 +39,14 @@
       institution: Brain Research Instıtute, University of Zurich
       year: 2016 - 2025
       description:
-        - Deputy director of animal experimentation 
+        - Deputy director of animal experimentation
         - title: Signal processing
           contents:
             - Spike-sorting
             - Photostimulation locked uncaging-ephys analysis
         - title: Image processing
           contents:
-            - Synaptic puncta detection and colocalization 
+            - Synaptic puncta detection and colocalization
             - Detection and segmentation of different cellular structures in confocal images
     - title: Visiting Professor
       institution: Kadir Has University, İstanbul, Türkiye

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper "[Acute psilocybin or ethocybin leads to a sustained increase in Pavlovian aversion memory in male mice](https://doi.org/10.3389/fphar.2026.1918182)" has been published in *Frontiers in Pharmacology*.
+Our paper "[Acute psilocybin or ethocybin leads to a sustained increase in Pavlovian aversion memory in male mice](https://doi.org/10.3389/fphar.2026.1918182)" has been published in _Frontiers in Pharmacology_.

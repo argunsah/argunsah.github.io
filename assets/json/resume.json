@@ -68,7 +68,7 @@
       "issuer": "UZH",
       "url": "https://vsfltkreg.uzh.ch/course/m-1/en",
       "icon": "fa-solid fa-tag"
-    },
+    }
   ],
   "publications": [
     {
@@ -98,22 +98,13 @@
       "name": "Data Analysis",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Signal Processing",
-        "Image Processing",
-        "Machine Learning"
-      ]
+      "keywords": ["Signal Processing", "Image Processing", "Machine Learning"]
     },
     {
       "name": "Programming",
       "level": "Master",
       "icon": "fa-solid fa-hashtag",
-      "keywords": [
-        "Matlab",
-        "Python",
-        "Borland C",
-        "Basic 1.1"
-      ]
+      "keywords": ["Matlab", "Python", "Borland C", "Basic 1.1"]
     }
   ],
   "languages": [
@@ -142,11 +133,7 @@
     {
       "name": "Physics",
       "icon": "fa-solid fa-tag",
-      "keywords": [
-        "String theory",
-        "Quantum gravity",
-        "Inverse square law interpretations"
-      ]
+      "keywords": ["String theory", "Quantum gravity", "Inverse square law interpretations"]
     }
   ],
   "references": [
